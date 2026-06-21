@@ -1,0 +1,40 @@
+{
+  "name": "Cricket Live Scorer",
+  "short_name": "Cricket Scorer",
+  "description": "Professional cricket scoring app for tournaments, clubs, and academies",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay", "standalone", "minimal-ui"],
+  "background_color": "#0f1a14",
+  "theme_color": "#16a34a",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/apple-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["sports", "utilities"],
+  "screenshots": [],
+  "shortcuts": [
+    {
+      "name": "New Match",
+      "url": "/matches/new",
+      "description": "Create a new cricket match"
+    },
+    {
+      "name": "Live Matches",
+      "url": "/",
+      "description": "View live matches"
+    }
+  ]
+}
